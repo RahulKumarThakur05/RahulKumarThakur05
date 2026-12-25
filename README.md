@@ -1,74 +1,45 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Rahul Kumar Thakur, Java Backend Developer and Software Engineer" width="100%">
+<img src="assets/profile-v6-hero.svg" width="100%" alt="Rahul Kumar Thakur — Software Engineer, Java Backend Developer, 2 years of professional experience">
 
-<a href="https://rahuldev.pages.dev/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="150"></a>
-<a href="https://www.linkedin.com/in/rahul-kumar-thakur-270050229/"><img src="assets/btn-linkedin.svg" alt="Linkedin" width="150"></a>
-<a href="mailto:rahulku75564@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="150"></a>
-
-</div>
-
-<img src="assets/h-about.svg" alt="Developer identity" width="100%">
-
-```java
-var developer = new BackendEngineer(
-    "Rahul Kumar Thakur",
-    List.of("REST APIs", "Microservices", "Access control", "Query tuning"),
-    "Open to Backend and Software Engineer roles"
-);
-```
-
-I build backend systems for healthcare and education, with a focus on secure APIs, clear domain design and data that stays fast as it grows.
-
-<img src="assets/h-stack.svg" alt="Technology stack" width="100%">
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,redis&theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, MongoDB, Redis">
-
-<img src="https://skillicons.dev/icons?i=docker,aws,jenkins,git,react&theme=dark" alt="Docker, AWS, Jenkins, Git, React">
+<a href="https://rahuldev.pages.dev/"><img src="assets/profile-v6-portfolio.svg" width="32%" alt="Portfolio — rahuldev.pages.dev"></a>
+<a href="https://www.linkedin.com/in/rahulkumarthakur2002/"><img src="assets/profile-v6-linkedin.svg" width="32%" alt="Connect on LinkedIn"></a>
+<a href="mailto:rahulku75564@gmail.com"><img src="assets/profile-v6-email.svg" width="32%" alt="Email — rahulku75564@gmail.com"></a>
 
 </div>
 
-Spring Boot, Spring Security, Spring Data JPA, REST APIs and microservices.
+## About
 
-<img src="assets/h-exp.svg" alt="Experience" width="100%">
+Java Backend Developer with 2 years of professional experience building Spring Boot microservices for healthcare and multi-tenant SaaS. I work on secure REST APIs, database modeling and query optimization, and reliable service delivery. I'm open to Java backend and software engineer opportunities.
 
-**Software Engineer, Sneh Bharat Pvt. Ltd.** (Jan 2026 to present)<br>
-Spring Boot APIs for hospital operations, role-based security and PostgreSQL optimisation.
+<img src="assets/profile-v6-work.svg" width="100%" alt="Professional work at Sneh Bharat and Vais Engineering; HIMS workflows and end-to-end education SaaS delivery">
 
-**Associate Software Developer, Vais Engineering Pvt. Ltd.** (Oct 2024 to Oct 2025)<br>
-Multi-tenant backend services, Redis caching, Razorpay payments and webhook workflows.
+## Public repositories
 
-<img src="assets/h-work.svg" alt="Projects and work" width="100%">
+<p align="center">
+<a href="https://github.com/RahulKumarThakur05/travel-and-tourism-mgmt"><img src="assets/profile-v6-public-java.svg" width="49%" alt="Java Travel Management public source repository"></a>
+<a href="https://github.com/RahulKumarThakur05/rahul-dev-portfolio"><img src="assets/profile-v6-public-portfolio.svg" width="49%" alt="React and TypeScript portfolio source repository"></a>
+</p>
 
-<img src="assets/hmis.svg" alt="Hospital management system, private work: Spring Boot APIs, role-based access, faster PostgreSQL queries" width="100%">
+<img src="assets/profile-v6-stack.svg" width="100%" alt="Java, Spring Boot, JPA, Hibernate, REST APIs, microservices, Spring Security, JWT, OAuth2, PostgreSQL, MySQL, MongoDB, Redis, AWS, Docker, Jenkins, GitLab CI/CD, RHEL, Cloudflare Tunnel, JUnit, Mockito, Git, Maven and Gradle">
 
-<img src="assets/saas.svg" alt="Multi-tenant education SaaS, private work: tenant isolation, JWT and OAuth2, Redis caching" width="100%">
+## GitHub activity
 
-<a href="https://github.com/RahulKumarThakur05/rahul-dev-portfolio"><img src="assets/portfolio.svg" alt="Developer portfolio, public repository built with React and TypeScript" width="100%"></a>
+<img src="assets/profile-v6-contributions.svg" width="100%" alt="Actual public contributions visualized in isometric 3D">
 
-<img src="assets/h-stats.svg" alt="GitHub activity" width="100%">
+<img src="assets/profile-v6-stats.svg" width="100%" alt="Public GitHub statistics, streaks and most-used languages">
 
-<div align="center">
+<img src="assets/profile-v6-snake.svg" width="100%" alt="Animated contribution calendar">
 
-<img src="https://github-stats-extended.vercel.app/api?username=RahulKumarThakur05&show_icons=true&bg_color=0B1120&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF&hide_border=true" alt="GitHub statistics" width="420">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RahulKumarThakur05&layout=compact&bg_color=0B1120&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF&hide_border=true" alt="Most used languages" width="420">
+[View live GitHub activity](https://github.com/RahulKumarThakur05)
 
-<img src="https://ghchart.rshah.org/3B82F6/RahulKumarThakur05" alt="GitHub contribution graph" width="100%">
+### Contact
 
-<img src="https://raw.githubusercontent.com/RahulKumarThakur05/RahulKumarThakur05/output/snake.svg" alt="Snake animation over the contribution graph" width="100%">
+[Portfolio](https://rahuldev.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/rahulkumarthakur2002/) · [rahulku75564@gmail.com](mailto:rahulku75564@gmail.com)
 
-</div>
+<details><summary>Professional experience (text)</summary>
 
-<img src="assets/h-connect.svg" alt="Connect" width="100%">
+- **Software Engineer, Sneh Bharat Pvt. Ltd. (Jan 2026–present):** Java microservices for hospital management, nursing station, ventilator and oxygen support, bed-transfer workflows, validation and testing.
+- **Associate Software Developer, Vais Engineering Pvt. Ltd. (Oct 2024–Oct 2025):** End-to-end delivery of school management SaaS, secure multi-tenant services, payments, Redis caching and AWS deployment.
 
-<div align="center">
-
-<a href="https://rahuldev.pages.dev/"><img src="assets/btn-portfolio.svg" alt="Portfolio" width="150"></a>
-<a href="https://www.linkedin.com/in/rahul-kumar-thakur-270050229/"><img src="assets/btn-linkedin.svg" alt="Linkedin" width="150"></a>
-<a href="mailto:rahulku75564@gmail.com"><img src="assets/btn-email.svg" alt="Email" width="150"></a>
-
-<img src="assets/footer.svg" alt="Write code the next engineer can change with confidence" width="100%">
-
-</div>
+</details>
