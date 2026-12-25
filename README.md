@@ -1,37 +1,32 @@
 # Rahul Kumar Thakur
 
-**Java Backend Developer** · Spring Boot, Microservices, REST APIs · India
+**Java Backend Developer** · Spring Boot, Microservices, PostgreSQL · India
 
-2+ years of experience. Open to Backend Developer and Software Engineer roles.
+[Portfolio](https://rahuldev.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-thakur-270050229/) · [Email](mailto:rahulku75564@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-thakur-270050229/) · [Email](mailto:YOUR_EMAIL)
+I have 2+ years of experience building backend systems in healthcare and education, mostly REST APIs, multi-tenant access control and database performance work. I am open to Backend Developer and Software Engineer roles.
 
-## About
+## Experience
 
-I build backend services with Java and Spring Boot. My focus is REST API design, access control with Spring Security, OAuth2 and JWT, and data access with JPA and Hibernate. I try to keep code simple to test and safe to change.
+**Software Engineer, Sneh Bharat Pvt. Ltd.** · Jan 2026 – Present
+- Build Spring Boot APIs for a hospital management system: patient registration, appointments, billing and EMR.
+- Secure endpoints with role-based access control for 10+ user roles using Spring Security.
+- Improved PostgreSQL query performance by 35% through indexing, schema and execution plan work.
+
+**Associate Software Developer, Vais Engineering Pvt. Ltd.** · Oct 2024 – Oct 2025
+- Built backend services for a multi-tenant education SaaS supporting 20+ organizations.
+- Secured 30+ REST APIs with Spring Security, JWT and OAuth2.
+- Added Redis caching, improving API response times by 40% during peak traffic.
+- Integrated Razorpay payments and webhook-based workflows.
+
+*Work code is private. I am happy to discuss the design decisions behind it.*
 
 ## Tech Stack
 
 | | |
 |---|---|
-| **Backend** | Java, Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate |
-| **Architecture** | Microservices, REST, Domain-Driven Design, SOLID, design patterns |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
-| **DevOps and cloud** | AWS, Docker, Jenkins, GitHub Actions, Git |
-| **Testing** | Unit and integration testing |
-| **Frontend** | React, JavaScript, HTML, CSS |
-
-<!--
-Fill in these two sections with real details, then move them above this comment.
-
-## Selected Work
-
-### [Project name](https://github.com/YOUR_USERNAME/REPOSITORY)
-What problem it solves, in one sentence.
-- Built with: (only what the code actually uses)
-- Worth a look: one design decision and why you made it
-
-## At Work
-- Built (what) for (which kind of system) using (technology). Result: (what changed).
-Keep employer names, internal details and private numbers out unless you are allowed to share them.
--->
+| **Languages** | Java (8, 17, 21), JavaScript |
+| **Backend** | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate |
+| **Data** | PostgreSQL, MySQL, MongoDB, Oracle, Redis |
+| **Cloud and DevOps** | AWS (EC2, S3, RDS), Docker, Jenkins, GitLab CI/CD, Linux, Git |
+| **Practices** | Microservices, Domain-Driven Design, SOLID, unit testing, code review |
